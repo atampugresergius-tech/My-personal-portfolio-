@@ -1,85 +1,61 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffcc00">
+  <title>MoMo USSD Simulator — Educational Project</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+  <header class="topbar">
+    <div class="brand-mark">MoMo<span>SIM</span></div>
+    <div class="top-note">EDUCATIONAL SIMULATION · NOT AN OFFICIAL MTN SERVICE</div>
+  </header>
 
-    <!-- Navigation -->
-    <header>
-        <h1>My Portfolio</h1>
-
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-
-    <!-- Home Section -->
-    <section id="home">
-        <h2>Hello, I'm a Computer Science Student</h2>
-
-        <p>
-            Welcome to my personal portfolio.
-            I am learning programming and web development.
-        </p>
-
-        <button onclick="exploreProjects()">
-    Explore My Work
-        </button>
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">C PROGRAMMING PROJECT</p>
+      <h1>Mobile money,<br><span>simulated.</span></h1>
+      <p class="intro-copy">Explore a safe, interactive demonstration of a USSD mobile-money menu. All customers, PINs, balances and transactions are fictional.</p>
+      <div class="feature-pills">
+        <span>PIN security</span><span>Transactions</span><span>Local demo data</span>
+      </div>
+      <div class="project-note">
+        <strong>Demo account</strong>
+        <p>Phone: <code>0240000001</code><br>Demo PIN: <code>1234</code><br>Starting balance: <code>GH₵ 500.00</code></p>
+        <small>Use only this fictional demo account. Do not enter real financial details.</small>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <button onclick="welcomeUser()">
-    Say Hello
-    </button>
-        <h2>About Me</h2>
-
-        <p>
-            I am a Computer Science student
-            passionate about technology,
-            programming and innovation.
-        </p>
-    </>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>C++</li>
-        </ul>
+    <section class="phone-wrap" aria-label="USSD phone simulator">
+      <div class="phone">
+        <div class="phone-notch"><span></span></div>
+        <div class="phone-screen">
+          <div class="statusbar"><span>● Demo network</span><span>●●●  100%</span></div>
+          <div class="screen-heading">
+            <div class="mini-logo">MoMo</div>
+            <div><strong>USSD Service</strong><small>Educational simulator</small></div>
+          </div>
+          <div id="ussd" class="ussd-content" aria-live="polite">
+            <div class="welcome">
+              <div class="welcome-icon">₵</div>
+              <h2>Welcome</h2>
+              <p>Simulate a mobile money session.</p>
+              <button id="startBtn" class="primary-btn">Dial *170#</button>
+            </div>
+          </div>
+          <div class="phone-footer"><span></span><span></span><span></span></div>
+        </div>
+      </div>
+      <p class="phone-caption">Interactive USSD screen · Demo only</p>
     </section>
+  </main>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <p>My programming projects will appear here.</p>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-
-        <p>Thank you for visiting my portfolio.</p>
-    </section>
-
-    <script src="script.js"></script>
-
+  <footer>
+    <span>Built for learning C programming and software design.</span>
+    <span>Nothing here moves real money.</span>
+  </footer>
+  <script src="app.js"></script>
 </body>
 </html>
